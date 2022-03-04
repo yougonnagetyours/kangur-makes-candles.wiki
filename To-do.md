@@ -1,5 +1,7 @@
-* Redux
-* Avoid re-rendering in ProductDetails map function - https://redux.js.org/tutorials/fundamentals/part-5-ui-react#react-redux-patterns
-* Add loader when click on "add to cart"
+* Redux:
+  * Redux refactor for search state
+  * Implement isBusy for checkout
+  * Write isBusy handlers in one function
+* Avoid re-rendering in ProductDetails map function - try to fetch specified one
 * fetchSubdivisions - handle it
 * React Hook Form - refactor - make the inputs separate components
